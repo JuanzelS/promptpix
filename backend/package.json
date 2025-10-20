@@ -1,0 +1,13 @@
+{
+  "name": "caption-backend",
+  "version": "1.0.0",
+  "description": "AI-powered image caption generator backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["ai", "captions", "openai"],
+  "author": "",
+  "license": "ISC"
+}
